@@ -1,0 +1,5 @@
+{
+  "name": "Copy of DataValidator AI",
+  "description": "An automated data validation pipeline that uses Gemini AI to infer schemas, detect anomalies, and suggest data quality rules for uploaded datasets.",
+  "requestFramePermissions": []
+}
